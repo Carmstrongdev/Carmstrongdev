@@ -27,8 +27,10 @@ https://github.com/Carmstrongdev/Automation_with_Python
 - <b>Software Engineering Documentation Practices</b><br/>
 https://github.com/Carmstrongdev/Hangman-Game
 
+
+- <b>AI Engineering Projects</b><br/>
+https://github.com/Carmstrongdev/AgenticCoding.git
 <!-- Future Projects -->
-- <b>AI Engineering Projects</b>
 - <b>Full Stack Web Applications</b>
 
 <h2> Certifications</h2>
