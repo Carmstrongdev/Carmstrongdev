@@ -36,6 +36,8 @@ https://github.com/Carmstrongdev/HotelReservFullStackPro.git
 
 <h2> Certifications</h2>
 
+- <a href="https://www.credly.com/badges/2d3b568d-7f70-4fa3-82c7-5d8448b6388c">AWS Certified Cloud Practitioner</a>
+
 - <a href="https://www.coursera.org/account/accomplishments/verify/4286L30UGBQJ">Meta Front-End Developer Professional Certificate</a>
 
 - <a href="https://cs.lpi.org/caf/Xamman/certification/verify/LPI000689338/udegwxp7h8">Linux Essentials Certification (LPI)</a>
