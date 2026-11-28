@@ -34,6 +34,8 @@ https://github.com/Carmstrongdev/AgenticCoding.git
 - <b>Full Stack Web Applications</b><br/>
 https://github.com/Carmstrongdev/HotelReservFullStackPro.git
 
+  https://carmstrongdev.github.io/Vacation-Scheduler/
+
 - <b>Front End Development</b><br/>
 https://github.com/Carmstrongdev/Front-End-Website.git
 
